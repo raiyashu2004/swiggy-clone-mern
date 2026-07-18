@@ -5,8 +5,8 @@ import { useCart } from '../context/CartContext';
 import { ShoppingBag, User, Search, LogOut, Clock } from 'lucide-react';
 
 const Navbar = ({ searchTerm, setSearchTerm }) => {
-  const { user, openAuthModal, logout } = useAuth();
-  const { totalQuantity, openCart } = useCart();
+  const { user, openAuthModal, logout } = useAuth() || {};
+  const { totalQuantity, openCart } = useCart() || {};
 
   return (
     <header style={{
